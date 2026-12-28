@@ -41,7 +41,8 @@ Please confirm that you have completed the following requirements by checking al
 - [ ] Permission forms:
   - [ ] Collected from all authors
   - [ ] Named according to paper ID with `Permission` suffix
-  - [ ] Will be provided separately to the editor.
+  - [ ] Uploaded as `vXpermissions.zip`, using the private link from the series editors (please do not post the link here)
+  - [ ] Not included in this pull request or our fork, which are public
 
 ### Additional Comments
 <!-- please place any additional information for the PMLR Series Editors here -->
