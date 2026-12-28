@@ -41,7 +41,7 @@ Please confirm that you have completed the following requirements by checking al
 - [ ] Permission forms:
   - [ ] Collected from all authors
   - [ ] Named according to paper ID with `Permission` suffix
-  - [ ] Uploaded as `vXpermissions.zip`, using the private link from the series editors (please do not post the link here)
+  - [ ] Uploaded as `vXXXpermissions.zip`, where XXX is the volume number, using the private link from the series editors (please do not post the link here)
   - [ ] Not included in this pull request or our fork, which are public
 
 ### Additional Comments
