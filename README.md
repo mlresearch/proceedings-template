@@ -49,7 +49,7 @@ PDFs and supplementary files must be placed in the root folder of this GitHub re
 
 Each author must sign a permission form. The forms should be:
 - Named according to the paper ID with `Permission` suffix (e.g., `reid25aPermission.pdf`)
-- Collected in a single zip file called `vXpermissions.zip` (e.g., `v283permissions.zip`)
+- Collected in a single zip file called `vXXXpermissions.zip` (e.g., `v283permissions.zip`)
 - Uploaded using the private upload link the series editors sent you when your repository was ready (no account needed). If you do not have the link, ask for it at proceedings@mlr.press. Please do not post the link publicly.
 
 **Do not add the signed forms to this repository, your fork or your pull request.** These are public, and the forms contain signatures and contact details.
