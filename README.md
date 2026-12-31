@@ -42,6 +42,7 @@ PDFs and supplementary files must be placed in the root folder of this GitHub re
 
 - Paper PDFs must have filenames corresponding to their BibTeX entry identifiers (e.g., `reid25a.pdf`)
 - Supplementary files must begin with the same ID plus `-supp` suffix (e.g., `reid25a-supp.pdf`)
+- Each paper PDF and each supplementary file must be no larger than 20MB. Please tell authors this in your camera-ready instructions; large PDFs can usually be reduced by compressing or downsampling their images. `pmlint` treats larger files as an error from 1 January 2027
 - For software links, add a `software` field to the BibTeX entry with the URL
 - For video links, add a `video` field to the BibTeX entry with the URL
 
