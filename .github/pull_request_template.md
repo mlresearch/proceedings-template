@@ -28,6 +28,7 @@ Please confirm that you have completed the following requirements by checking al
 - [ ] All paper files are correctly formatted:
   - [ ] PDF filenames match their BibTeX identifiers
   - [ ] Supplementary files use the `-supp` suffix
+  - [ ] No paper or supplementary file is larger than 20MB
   - [ ] All PDFs open correctly and are not corrupted
   - [ ] If needed Software and video links are provided as fields in the BibTeX entries (don't provide software or video as files)
 
