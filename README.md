@@ -43,6 +43,7 @@ PDFs and supplementary files must be placed in the root folder of this GitHub re
 - Paper PDFs must have filenames corresponding to their BibTeX entry identifiers (e.g., `reid25a.pdf`)
 - Supplementary files must begin with the same ID plus `-supp` suffix (e.g., `reid25a-supp.pdf`)
 - Each paper PDF and each supplementary file must be no larger than 20MB. Please tell authors this in your camera-ready instructions; large PDFs can usually be reduced by compressing or downsampling their images. `pmlint` treats larger files as an error from 1 January 2027
+- The whole repository must be no larger than 10GB, including its git history. A file stays in the history after it is replaced or deleted, so check file sizes before you commit. With 1,000 papers, the files for each paper must average less than 10MB. If you expect your volume to be larger than 10GB, contact proceedings@mlr.press before adding any files
 - For software links, add a `software` field to the BibTeX entry with the URL
 - For video links, add a `video` field to the BibTeX entry with the URL
 
